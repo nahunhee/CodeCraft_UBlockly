@@ -1,5 +1,7 @@
 # CodeCraft
 
+**[▶ Play the live demo in your browser](https://nahunhee.github.io/CodeCraft_UBlocky/)**
+
 **A native C# implementation of Blockly-style visual programming for Unity and WebGL.**
 
 Players snap blocks together, press **Run**, and watch GameObjects move, change color, and speak in a 3D scene.
@@ -25,7 +27,7 @@ Open **CodeCraft → Block Catalog** in Unity and choose **+ New block**. Define
 
 Open [CubeDemo.unity](Assets/CodeCraft/Demos/CubeDemo.unity) in Unity 6000.6.0f1. Press **Play** in Unity, then **Run** in the panel. The cube moves three times and speaks. Press **Space** to fire a sphere.
 
-To try it in a browser, follow the [WebGL build guide](DEVELOPMENT.md#run-in-a-browser).
+To build your own browser version, follow the [WebGL build guide](DEVELOPMENT.md#run-in-a-browser).
 
 [Setup and developer guide](DEVELOPMENT.md) · [User guide](Docs/GettingStarted.md) · [Custom blocks](Docs/CustomBlocks.md) · [Architecture](Docs/Architecture.md)
 
