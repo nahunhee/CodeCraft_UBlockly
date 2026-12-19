@@ -1,16 +1,22 @@
-# CodeCraft
+# CodeCraft_UBlockly
 
-**[▶ Play the live demo in your browser](https://nahunhee.github.io/CodeCraft_UBlocky/)**
+**A native C# implementation of Blockly-style visual programming for Unity3D**
 
-**A native C# implementation of Blockly-style visual programming for Unity and WebGL.**
+**[▶ Play the WebGL demo in your browser](https://nahunhee.github.io/CodeCraft_UBlocky/)**
 
-Players snap blocks together, press **Run**, and watch GameObjects move, change color, and speak in a 3D scene.
+Add visual programming to **2D games, 3D worlds, and VR experiences**. Players snap blocks together, press **Run**, and see their code control objects in the scene.
 
-![CodeCraft in action with draggable blocks, a repeat loop and a programmable cube](Docs/Media/main.gif)
+![CodeCraft_UBlockly in action with draggable blocks, a repeat loop and a programmable cube](Docs/Media/main.gif)
 
-## Why use CodeCraft?
+## What can you build?
 
-- **Build once for Unity and WebGL.** The C# editor and interpreter run inside your scene without a separate JavaScript block editor.
+- **2D games** — Connect movement blocks to a sprite and let players guide it through a maze.
+- **3D worlds** — Program a robot to move, turn, and respond to signals from other objects.
+- **VR experiences** — Adapt the panel to a world-space Canvas and connect your XR input so players can assemble blocks with controllers.
+
+## Why use CodeCraft_UBlockly?
+
+- **Run directly in Unity.** The block editor uses Unity UI, and the C# interpreter calls your gameplay code in the scene.
 - **Connect blocks to GameObjects.** Give each object a panel and coordinate their actions with shared variables and signals.
 - **Design lessons in the Inspector.** Start with movement blocks and introduce loops, conditions, and functions as players progress.
 - **Create custom blocks.** Preview each block in the Block Catalog and connect it to your own C# gameplay code.
@@ -33,6 +39,6 @@ To build your own browser version, follow the [WebGL build guide](DEVELOPMENT.md
 
 ## Credits and usage
 
-CodeCraft Unity builds on ideas from [Google Blockly](https://developers.google.com/blockly), [Blocks Engine 2 on the Unity Asset Store](https://assetstore.unity.com/packages/templates/systems/blocks-engine-2-201602), and [Sebastian Lague’s YouTube channel](https://www.youtube.com/channel/UCmtyQOKKmrMVaKuRXz02jbQ).
+CodeCraft_UBlockly builds on ideas from [Google Blockly](https://developers.google.com/blockly), [Blocks Engine 2 on the Unity Asset Store](https://assetstore.unity.com/packages/templates/systems/blocks-engine-2-201602), and [Sebastian Lague’s YouTube channel](https://www.youtube.com/channel/UCmtyQOKKmrMVaKuRXz02jbQ).
 
-**Anyone can use CodeCraft Unity in their own projects**, from classroom coding lessons to games and interactive experiences.
+**Anyone can use CodeCraft_UBlockly in their own projects**, from classroom coding lessons to games and interactive experiences.
