@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071421">
+  <meta name="description" content="Snap blocks together and program a cube in CodeCraft’s interactive Unity WebGL demo.">
+  <title>CodeCraft · Interactive demo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23071421'/%3E%3Cpath fill='%235cd9cf' d='M6 9h6q4-6 8 0h6v6H6z'/%3E%3Cpath fill='%234299ff' d='M6 18h20v6H6z'/%3E%3C/svg%3E">
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: #071421; }
+    body { color: #eef7ff; font: 16px/1.5 system-ui, sans-serif; }
+    canvas { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; background: #071421; }
+    #loading[hidden] { display: none; }
+    main { width: min(80vw, 21rem); text-align: center; }
+    h1 { margin: 0; letter-spacing: -.04em; font-size: 2.25rem; }
+    h1 span { color: #5cd9cf; }
+    progress { width: 100%; height: .45rem; margin: 1.5rem 0 .5rem; border: 0; border-radius: 1rem; overflow: hidden; background: #20384c; accent-color: #5cd9cf; }
+    progress::-webkit-progress-bar { background: #20384c; }
+    progress::-webkit-progress-value { background: #5cd9cf; }
+    #status { margin: 0; color: #bdcdda; font-size: .95rem; }
+    a { color: #5cd9cf; }
+  </style>
+</head>
+<body>
+  <canvas id="unity-canvas" width="1600" height="900" tabindex="0" aria-label="CodeCraft cube demo"></canvas>
+  <div id="loading">
+    <main>
+      <h1>Code<span>Craft</span></h1>
+      <progress id="progress" aria-label="Loading demo" max="1" value="0"></progress>
+      <p id="status" role="status">Loading the demo…</p>
+      <a id="retry" hidden href="./">Try again</a>
+      <noscript>Enable JavaScript to run this demo.</noscript>
+    </main>
+  </div>
+  <script>
+    const canvas = document.getElementById('unity-canvas');
+    const progress = document.getElementById('progress');
+    function failure(error) {
+      console.error(error);
+      progress.hidden = true;
+      document.getElementById('status').textContent = 'The demo couldn’t start. Check your connection and make sure WebGL 2 is enabled.';
+      document.getElementById('retry').hidden = false;
+    }
+    const loader = document.createElement('script');
+    loader.src = 'Build/CodeCraft.loader.js';
+    loader.onerror = failure;
+    loader.onload = () => {
+      createUnityInstance(canvas, {
+        dataUrl: 'Build/CodeCraft.data.unityweb',
+        frameworkUrl: 'Build/CodeCraft.framework.js.unityweb',
+        codeUrl: 'Build/CodeCraft.wasm.unityweb',
+        streamingAssetsUrl: 'StreamingAssets',
+        companyName: 'CodeCraft',
+        productName: 'CodeCraft_Unity3D',
+        productVersion: '0.1.0'
+      }, value => {
+        progress.value = value;
+        if (value >= .9) document.getElementById('status').textContent = 'Starting the demo…';
+      }).then(() => {
+        document.getElementById('loading').hidden = true;
+        canvas.focus();
+      }).catch(failure);
+    };
+    document.head.appendChild(loader);
+  </script>
+</body>
+</html>
