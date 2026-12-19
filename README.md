@@ -2,7 +2,7 @@
 
 **A native C# implementation of Blockly-style visual programming for Unity3D**
 
-**[▶ Play the WebGL demo in your browser](https://nahunhee.github.io/CodeCraft_UBlocky/)**
+**[▶ Play the WebGL demo in your browser](https://nahunhee.github.io/CodeCraft_UBlockly/)**
 
 Add visual programming to **2D games, 3D worlds, and VR experiences**. Players snap blocks together, press **Run**, and see their code control objects in the scene.
 

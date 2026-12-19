@@ -8,7 +8,7 @@ Build a program by snapping blocks together, then run it on a GameObject. CodeCr
 
 ## Run the cube demo
 
-1. Clone [CodeCraft](https://github.com/nahunhee/CodeCraft_UBlocky) or download and extract the source ZIP. The images and fonts are included.
+1. Clone [CodeCraft](https://github.com/nahunhee/CodeCraft_UBlockly) or download and extract the source ZIP. The images and fonts are included.
 2. Open the folder containing `Assets`, `Packages` and `ProjectSettings` in Unity Hub. Use [Unity 6000.6.0f1](ProjectSettings/ProjectVersion.txt) and let Unity finish importing packages and assets.
 3. Open [CubeDemo.unity](Assets/CodeCraft/Demos/CubeDemo.unity) and press **Play** in Unity. Drag the panel by its title bar to uncover the cube.
 4. Click **Run** in the panel. The example moves the cube forward three times and displays “Mission complete!” Click the cube to change its color or press **Space** in the Game view to launch a sphere.
