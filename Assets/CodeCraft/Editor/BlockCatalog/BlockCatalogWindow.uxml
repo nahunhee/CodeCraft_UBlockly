@@ -1,0 +1,57 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="True">
+    <Style src="BlockCatalogWindow.uss" />
+    <ui:VisualElement name="catalog" class="catalog">
+        <ui:VisualElement class="row toolbar">
+            <ui:Image name="logo" />
+            <ui:Label text="Block Catalog" class="title" />
+            <ui:Label text="CODECRAFT" class="small brand" />
+            <ui:VisualElement class="grow" />
+            <ui:Button name="registry" text="Validate registry" class="subtle" />
+            <ui:Button name="new" text="+  New block" class="primary" />
+        </ui:VisualElement>
+        <ui:VisualElement class="row grow">
+            <ui:VisualElement class="rail">
+                <ui:VisualElement class="row search-box">
+                    <ui:TextField name="search" />
+                    <ui:Button name="clear-search" text="×" class="bare" />
+                </ui:VisualElement>
+                <ui:VisualElement name="filters" class="row">
+                    <ui:Button name="all" text="All" />
+                    <ui:Button name="standard" text="Standard" />
+                    <ui:Button name="custom" text="Custom" />
+                </ui:VisualElement>
+                <ui:ScrollView name="library" mode="Vertical" class="grow" />
+                <ui:Label name="missing-packs" class="warning" />
+                <ui:Label name="count" class="muted footer" />
+            </ui:VisualElement>
+            <ui:VisualElement class="grow detail">
+                <ui:VisualElement class="row heading">
+                    <ui:VisualElement class="grow">
+                        <ui:Label name="name" class="title" />
+                        <ui:Label name="id" class="muted" />
+                    </ui:VisualElement>
+                    <ui:Label name="badge" class="badge" />
+                </ui:VisualElement>
+                <ui:VisualElement name="stage">
+                    <ui:VisualElement name="preview" />
+                    <ui:Label name="empty-preview" text="Enter a name to preview your block" class="muted" />
+                    <ui:Label text="PREVIEW" class="small" name="preview-tag" />
+                    <ui:DropdownField name="language" />
+                </ui:VisualElement>
+                <ui:VisualElement class="row tabs">
+                    <ui:Button name="definition-tab" text="Definition" />
+                    <ui:Button name="json-tab" text="JSON" />
+                    <ui:VisualElement class="grow" />
+                    <ui:Label name="source" class="muted" />
+                </ui:VisualElement>
+                <ui:ScrollView name="form" mode="Vertical" class="grow" />
+                <ui:TextField name="json" multiline="true" class="grow" />
+                <ui:VisualElement class="row actions">
+                    <ui:Label name="status" class="grow muted" />
+                    <ui:Button name="revert" text="Revert" />
+                    <ui:Button name="save" text="Save changes" class="primary" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

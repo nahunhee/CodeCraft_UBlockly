@@ -1,0 +1,6 @@
+<linker>
+  <!-- Fire creates a sphere at runtime. The demo scene only references a box collider. -->
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+</linker>

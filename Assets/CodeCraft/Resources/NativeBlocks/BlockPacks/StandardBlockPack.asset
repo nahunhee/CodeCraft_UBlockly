@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 725e4b29d51f1d147b295c86dd519428, type: 3}
+  m_Name: StandardBlockPack
+  m_EditorClassIdentifier: Assembly-CSharp::CodeCraft.Blocks.UI.BlockPackAsset
+  kind: 1
+  definitionFile: {fileID: 4900000, guid: 8dbc9f9160ed8a049a17764380d7fd7b, type: 3}
+  definitions: '[]'

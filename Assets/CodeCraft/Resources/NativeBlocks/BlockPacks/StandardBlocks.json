@@ -1,0 +1,642 @@
+[
+  {
+    "type": "event_start",
+    "label": "When run starts",
+    "category": "Events",
+    "hat": true
+  },
+  {
+    "type": "event_message",
+    "label": "When message received",
+    "category": "Events",
+    "hat": true,
+    "fields": [
+      {"name": "MESSAGE", "initial": "hello", "options": []}
+    ]
+  },
+  {
+    "type": "event_key",
+    "label": "When input is pressed",
+    "category": "Events",
+    "hat": true,
+    "fields": [
+      {"name": "KEY", "initial": "space", "options": []}
+    ]
+  },
+  {
+    "type": "event_click",
+    "label": "When this object clicked",
+    "category": "Events",
+    "hat": true
+  },
+  {
+    "type": "broadcast",
+    "label": "Send message",
+    "category": "Events",
+    "fields": [
+      {"name": "MESSAGE", "initial": "hello", "options": []}
+    ]
+  },
+  {
+    "type": "event_clone",
+    "label": "When cloned",
+    "category": "Events",
+    "hat": true
+  },
+  {
+    "type": "clone",
+    "label": "Create clone of this object",
+    "category": "Control"
+  },
+  {
+    "type": "elapsed",
+    "label": "Seconds since run",
+    "category": "Events",
+    "output": "Number"
+  },
+  {
+    "type": "cube_move",
+    "label": "Move forward",
+    "category": "Motion",
+    "inputs": [
+      {"name": "X", "label": "distance", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "X", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "cube_glide",
+    "label": "Glide forward",
+    "category": "Motion",
+    "inputs": [
+      {"name": "X", "label": "distance", "check": "Number", "kind": "Value"},
+      {"name": "TIME", "label": "seconds", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "X", "initial": "2", "options": []},
+      {"name": "TIME", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "cube_set_x",
+    "label": "Set cube X",
+    "category": "Motion",
+    "hiddenFromLibrary": true,
+    "inputs": [
+      {"name": "X", "label": "position", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "X", "initial": "0", "options": []}
+    ]
+  },
+  {
+    "type": "cube_rotate",
+    "label": "Turn cube Y",
+    "category": "Motion",
+    "inputs": [
+      {"name": "ANGLE", "label": "degrees", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "ANGLE", "initial": "45", "options": []}
+    ]
+  },
+  {
+    "type": "cube_color",
+    "label": "Set color to",
+    "category": "Motion",
+    "fields": [
+      {"name": "COLOR"}
+    ]
+  },
+  {
+    "type": "repeat",
+    "label": "Repeat",
+    "category": "Control",
+    "inputs": [
+      {"name": "COUNT", "label": "times", "check": "Number", "kind": "Value"},
+      {"name": "DO", "label": "do", "check": null, "kind": "Statement"}
+    ],
+    "fields": [
+      {"name": "COUNT", "initial": "3", "options": []}
+    ]
+  },
+  {
+    "type": "while",
+    "label": "While",
+    "category": "Control",
+    "inputs": [
+      {"name": "TEST", "label": "condition", "check": "Boolean", "kind": "Value"},
+      {"name": "DO", "label": "do", "check": null, "kind": "Statement"}
+    ],
+    "fields": [
+      {"name": "TEST", "initial": "true", "options": ["true", "false"]}
+    ]
+  },
+  {
+    "type": "if",
+    "label": "If / else",
+    "category": "Control",
+    "inputs": [
+      {"name": "TEST", "label": "condition", "check": "Boolean", "kind": "Value"},
+      {"name": "DO", "label": "then", "check": null, "kind": "Statement"},
+      {"name": "ELSE", "label": "else", "check": null, "kind": "Statement"}
+    ],
+    "fields": [
+      {"name": "TEST", "initial": "true", "options": ["true", "false"]}
+    ]
+  },
+  {
+    "type": "wait",
+    "label": "Wait",
+    "category": "Control",
+    "inputs": [
+      {"name": "TIME", "label": "seconds", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "TIME", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "break",
+    "label": "break",
+    "category": "Control",
+    "terminal": true
+  },
+  {
+    "type": "continue",
+    "label": "continue",
+    "category": "Control",
+    "terminal": true
+  },
+  {
+    "type": "stop",
+    "label": "Stop this flow",
+    "category": "Control",
+    "terminal": true
+  },
+  {
+    "type": "until",
+    "label": "Repeat until",
+    "category": "Control",
+    "inputs": [
+      {"name": "TEST", "label": "condition", "check": "Boolean", "kind": "Value"},
+      {"name": "DO", "label": "do", "check": null, "kind": "Statement"}
+    ],
+    "fields": [
+      {"name": "TEST", "initial": "false", "options": ["true", "false"]}
+    ]
+  },
+  {
+    "type": "stop_all",
+    "label": "Stop all flows",
+    "category": "Control",
+    "terminal": true
+  },
+  {
+    "type": "number",
+    "label": "Number",
+    "category": "Math",
+    "output": "Number",
+    "fields": [
+      {"name": "VALUE", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "arithmetic",
+    "label": "Calculate",
+    "category": "Math",
+    "output": "Number",
+    "inputs": [
+      {"name": "A", "label": "left", "check": "Number", "kind": "Value"},
+      {"name": "B", "label": "right", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "A", "initial": "1", "options": []},
+      {"name": "OP", "initial": "+", "options": ["+", "-", "*", "/", "%"]},
+      {"name": "B", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "random",
+    "label": "Random integer",
+    "category": "Math",
+    "output": "Number",
+    "inputs": [
+      {"name": "A", "label": "from", "check": "Number", "kind": "Value"},
+      {"name": "B", "label": "to", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "A", "initial": "1", "options": []},
+      {"name": "B", "initial": "10", "options": []}
+    ]
+  },
+  {
+    "type": "math_unary",
+    "label": "Math function",
+    "category": "Math",
+    "output": "Number",
+    "inputs": [
+      {"name": "VALUE", "label": "number", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "OP", "initial": "round", "options": ["round", "floor", "ceil", "abs", "sqrt", "sin", "cos", "log"]},
+      {"name": "VALUE", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "math_constant",
+    "label": "Math constant",
+    "category": "Math",
+    "output": "Number",
+    "fields": [
+      {"name": "VALUE", "initial": "pi", "options": ["pi", "e", "infinity"]}
+    ]
+  },
+  {
+    "type": "to_number",
+    "label": "Convert to number",
+    "category": "Math",
+    "output": "Number",
+    "inputs": [
+      {"name": "VALUE", "label": "value", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VALUE", "initial": "123", "options": []}
+    ]
+  },
+  {
+    "type": "compare",
+    "label": "Compare",
+    "category": "Logic",
+    "output": "Boolean",
+    "inputs": [
+      {"name": "A", "label": "left", "check": "Any", "kind": "Value"},
+      {"name": "B", "label": "right", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "A", "initial": "1", "options": []},
+      {"name": "OP", "initial": "=", "options": ["=", "!=", "<", ">", "<=", ">="]},
+      {"name": "B", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "boolean",
+    "label": "Boolean",
+    "category": "Logic",
+    "output": "Boolean",
+    "fields": [
+      {"name": "VALUE", "initial": "true", "options": ["true", "false"]}
+    ]
+  },
+  {
+    "type": "logic",
+    "label": "Logic",
+    "category": "Logic",
+    "output": "Boolean",
+    "inputs": [
+      {"name": "A", "label": "left", "check": "Boolean", "kind": "Value"},
+      {"name": "B", "label": "right", "check": "Boolean", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "A", "initial": "true", "options": ["true", "false"]},
+      {"name": "OP", "initial": "and", "options": ["and", "or"]},
+      {"name": "B", "initial": "true", "options": ["true", "false"]}
+    ]
+  },
+  {
+    "type": "not",
+    "label": "Not",
+    "category": "Logic",
+    "output": "Boolean",
+    "inputs": [
+      {"name": "VALUE", "label": "value", "check": "Boolean", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VALUE", "initial": "true", "options": ["true", "false"]}
+    ]
+  },
+  {
+    "type": "text",
+    "label": "Text",
+    "category": "Text",
+    "output": "String",
+    "fields": [
+      {"name": "VALUE", "initial": "Hello, space!", "options": []}
+    ]
+  },
+  {
+    "type": "join",
+    "label": "Join text",
+    "category": "Text",
+    "output": "String",
+    "inputs": [
+      {"name": "A", "label": "first", "check": "Any", "kind": "Value"},
+      {"name": "B", "label": "second", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "A", "initial": "Hello ", "options": []},
+      {"name": "B", "initial": "world", "options": []}
+    ]
+  },
+  {
+    "type": "say",
+    "label": "Say",
+    "category": "Text",
+    "inputs": [
+      {"name": "TEXT", "label": "message", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "TEXT", "initial": "Hello, space!", "options": []}
+    ]
+  },
+  {
+    "type": "say_for",
+    "label": "Say for seconds",
+    "category": "Text",
+    "inputs": [
+      {"name": "TEXT", "label": "message", "check": "Any", "kind": "Value"},
+      {"name": "TIME", "label": "seconds", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "TEXT", "initial": "Hello!", "options": []},
+      {"name": "TIME", "initial": "2", "options": []}
+    ]
+  },
+  {
+    "type": "text_length",
+    "label": "Text length",
+    "category": "Text",
+    "output": "Number",
+    "inputs": [
+      {"name": "TEXT", "label": "text", "check": "String", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "TEXT", "initial": "hello", "options": []}
+    ]
+  },
+  {
+    "type": "text_contains",
+    "label": "Text contains",
+    "category": "Text",
+    "output": "Boolean",
+    "inputs": [
+      {"name": "TEXT", "label": "text", "check": "String", "kind": "Value"},
+      {"name": "PART", "label": "contains", "check": "String", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "TEXT", "initial": "hello", "options": []},
+      {"name": "PART", "initial": "ell", "options": []}
+    ]
+  },
+  {
+    "type": "text_case",
+    "label": "Text case",
+    "category": "Text",
+    "output": "String",
+    "inputs": [
+      {"name": "TEXT", "label": "text", "check": "String", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "OP", "initial": "upper", "options": ["upper", "lower", "trim"]},
+      {"name": "TEXT", "initial": "hello", "options": []}
+    ]
+  },
+  {
+    "type": "to_text",
+    "label": "Convert to text",
+    "category": "Text",
+    "output": "String",
+    "inputs": [
+      {"name": "VALUE", "label": "value", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VALUE", "initial": "123", "options": []}
+    ]
+  },
+  {
+    "type": "say_clear",
+    "label": "Clear speech",
+    "category": "Text"
+  },
+  {
+    "type": "var_get",
+    "label": "Variable",
+    "category": "Variables",
+    "output": "Any",
+    "fields": [
+      {"name": "VAR", "initial": "score", "options": []}
+    ]
+  },
+  {
+    "type": "var_set",
+    "label": "Set variable",
+    "category": "Variables",
+    "inputs": [
+      {"name": "VALUE", "label": "value", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "score", "options": []},
+      {"name": "VALUE", "initial": "0", "options": []}
+    ]
+  },
+  {
+    "type": "var_change",
+    "label": "Change variable",
+    "category": "Variables",
+    "inputs": [
+      {"name": "VALUE", "label": "by", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "score", "options": []},
+      {"name": "VALUE", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "list_add",
+    "label": "Add to list",
+    "category": "Lists",
+    "inputs": [
+      {"name": "VALUE", "label": "item", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "VALUE", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "list_get",
+    "label": "List item",
+    "category": "Lists",
+    "output": "Any",
+    "inputs": [
+      {"name": "INDEX", "label": "position", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "INDEX", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "list_length",
+    "label": "List length",
+    "category": "Lists",
+    "output": "Number",
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []}
+    ]
+  },
+  {
+    "type": "list_delete",
+    "label": "Delete list item",
+    "category": "Lists",
+    "inputs": [
+      {"name": "INDEX", "label": "position", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "INDEX", "initial": "1", "options": []}
+    ]
+  },
+  {
+    "type": "list_set",
+    "label": "Replace list item",
+    "category": "Lists",
+    "inputs": [
+      {"name": "INDEX", "label": "position", "check": "Number", "kind": "Value"},
+      {"name": "VALUE", "label": "item", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "INDEX", "initial": "1", "options": []},
+      {"name": "VALUE", "initial": "0", "options": []}
+    ]
+  },
+  {
+    "type": "list_insert",
+    "label": "Insert list item",
+    "category": "Lists",
+    "inputs": [
+      {"name": "INDEX", "label": "position", "check": "Number", "kind": "Value"},
+      {"name": "VALUE", "label": "item", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "INDEX", "initial": "1", "options": []},
+      {"name": "VALUE", "initial": "0", "options": []}
+    ]
+  },
+  {
+    "type": "list_find",
+    "label": "Find list item",
+    "category": "Lists",
+    "output": "Number",
+    "inputs": [
+      {"name": "VALUE", "label": "item", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "VALUE", "initial": "0", "options": []}
+    ]
+  },
+  {
+    "type": "list_copy",
+    "label": "Copy list",
+    "category": "Lists",
+    "output": "List",
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []}
+    ]
+  },
+  {
+    "type": "list_sort",
+    "label": "Sort list",
+    "category": "Lists",
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "ORDER", "initial": "ascending", "options": ["ascending", "descending"]}
+    ]
+  },
+  {
+    "type": "list_slice",
+    "label": "List range",
+    "category": "Lists",
+    "output": "List",
+    "inputs": [
+      {"name": "FROM", "label": "from", "check": "Number", "kind": "Value"},
+      {"name": "TO", "label": "to", "check": "Number", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []},
+      {"name": "FROM", "initial": "1", "options": []},
+      {"name": "TO", "initial": "2", "options": []}
+    ]
+  },
+  {
+    "type": "list_empty",
+    "label": "List is empty",
+    "category": "Lists",
+    "output": "Boolean",
+    "fields": [
+      {"name": "VAR", "initial": "items", "options": []}
+    ]
+  },
+  {
+    "type": "function",
+    "label": "Define function",
+    "category": "Functions",
+    "hat": true,
+    "inputs": [
+      {"name": "DO", "label": "body", "check": null, "kind": "Statement"}
+    ],
+    "fields": [
+      {"name": "NAME", "initial": "double", "options": []}
+    ]
+  },
+  {
+    "type": "call",
+    "label": "Call function",
+    "category": "Functions",
+    "inputs": [
+      {"name": "ARG0", "label": "argument", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "NAME", "initial": "double", "options": []},
+      {"name": "ARG0", "initial": "2", "options": []}
+    ]
+  },
+  {
+    "type": "call_value",
+    "label": "Function result",
+    "category": "Functions",
+    "output": "Any",
+    "inputs": [
+      {"name": "ARG0", "label": "argument", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "NAME", "initial": "double", "options": []},
+      {"name": "ARG0", "initial": "2", "options": []}
+    ]
+  },
+  {
+    "type": "argument",
+    "label": "Argument",
+    "category": "Functions",
+    "output": "Any",
+    "fields": [
+      {"name": "NAME", "initial": "arg1", "options": []}
+    ]
+  },
+  {
+    "type": "return",
+    "label": "Return",
+    "category": "Functions",
+    "terminal": true,
+    "inputs": [
+      {"name": "VALUE", "label": "value", "check": "Any", "kind": "Value"}
+    ],
+    "fields": [
+      {"name": "VALUE", "initial": "0", "options": []}
+    ]
+  }
+]

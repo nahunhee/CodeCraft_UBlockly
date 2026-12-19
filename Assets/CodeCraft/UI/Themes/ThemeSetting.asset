@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29bc695912d87994ca42ffccdb025ffb, type: 3}
+  m_Name: ThemeSetting
+  m_EditorClassIdentifier: CodeCraft.Blocks.UGUI::CodeCraft.Blocks.UI.BlockTheme
+  input: {r: 0.91, g: 0.95, b: 0.98, a: 1}
+  inputText: {r: 0.09411765, g: 0.14509805, b: 0.21960784, a: 1}
+  text: {r: 1, g: 1, b: 1, a: 1}
+  accent: {r: 0.32, g: 0.83, b: 0.83, a: 1}
+  paletteInput: {r: 0.9411765, g: 0.95686275, b: 0.98039216, a: 1}
+  cornerRadius: 20
+  topBrightness: 1.2
+  bottomBrightness: 1.2
+  shadow:
+    enabled: 1
+    color: {r: 0, g: 0, b: 0, a: 1}
+    offset: {x: 0, y: 0}
+    spread: 2
+  outline:
+    color: {r: 0, g: 0, b: 0, a: 0.25}
+    hoverColor: {r: 1, g: 1, b: 1, a: 0.55}
+    selectedColor: {r: 1, g: 0.88, b: 0.45, a: 1}
+    width: 1.15
+    hoverWidth: 1.8
+    selectedWidth: 2.8
+  spacing:
+    paletteGap: 21.5
+    connectedStackGap: 2
+    inlineGap: 2
+    headerPadding: 7
+    bodyIndent: 28
+    minimumBodyHeight: 34
+  states:
+    disabledColor: {r: 0.208, g: 0.255, b: 0.333, a: 1}
+    runningColor: {r: 1, g: 1, b: 1, a: 1}
+    errorColor: {r: 0.808, g: 0.298, b: 0.365, a: 1}
+    disabledBlend: 0.7
+    runningBlend: 0.28
+  dragFeedback:
+    previewColor: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    showSnapIndicator: 1
+    snapColor: {r: 0.75, g: 0.75, b: 0.75, a: 1}
+    lineThickness: 4
+  defaultBlockColor: {r: 0.32156864, g: 0.39607844, b: 0.5019608, a: 1}
+  categoryColors:
+  - key: Events
+    enabled: 1
+    color: {r: 0.8156863, g: 0.1254902, b: 0.5647059, a: 1}
+  - key: Motion
+    enabled: 1
+    color: {r: 0.22352941, g: 0.49803922, b: 0.8352941, a: 1}
+  - key: Control
+    enabled: 1
+    color: {r: 0.84705883, g: 0.5372549, b: 0.1764706, a: 1}
+  - key: Logic
+    enabled: 1
+    color: {r: 0.38039216, g: 0.44705883, b: 0.8117647, a: 1}
+  - key: Math
+    enabled: 1
+    color: {r: 0.45882353, g: 0.4, b: 0.8039216, a: 1}
+  - key: Text
+    enabled: 1
+    color: {r: 0.1882353, g: 0.5921569, b: 0.5529412, a: 1}
+  - key: Variables
+    enabled: 1
+    color: {r: 0.78431374, g: 0.34509805, b: 0.49411765, a: 1}
+  - key: Lists
+    enabled: 1
+    color: {r: 0.6745098, g: 0.39607844, b: 0.7372549, a: 1}
+  - key: Functions
+    enabled: 1
+    color: {r: 0.5411765, g: 0.39607844, b: 0.77254903, a: 1}
+  - key: Custom
+    enabled: 1
+    color: {r: 0.20392157, g: 0.5568628, b: 0.67058825, a: 1}
+  - key: Missing
+    enabled: 1
+    color: {r: 0.6392157, g: 0.29803923, b: 0.39607844, a: 1}
+  blockTypeColors: []
+  setColorToOptions:
+  - key: cyan
+    enabled: 1
+    color: {r: 0.42352942, g: 0.8980392, b: 0.85882354, a: 1}
+  - key: coral
+    enabled: 1
+    color: {r: 1, g: 0.5254902, b: 0.4627451, a: 1}
+  - key: violet
+    enabled: 1
+    color: {r: 0.6666667, g: 0.54901963, b: 1, a: 1}
+  - key: gold
+    enabled: 1
+    color: {r: 0.9529412, g: 0.7647059, b: 0.42745098, a: 1}
+  - key: white
+    enabled: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  font: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

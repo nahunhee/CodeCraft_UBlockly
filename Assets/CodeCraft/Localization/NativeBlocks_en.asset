@@ -1,0 +1,675 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NativeBlocks_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 2c8e79b1de4c2bc43af4d9c7749caedb, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1484681216
+    m_Localized: when run starts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847040
+    m_Localized: when this object clicked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847041
+    m_Localized: when {KEY} is pressed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847042
+    m_Localized: when I receive {MESSAGE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847043
+    m_Localized: broadcast {MESSAGE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847045
+    m_Localized: move forward {X}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847046
+    m_Localized: set X to {X}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847047
+    m_Localized: glide forward {X} in {TIME} secs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847048
+    m_Localized: turn {ANGLE} degrees
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847049
+    m_Localized: set color to {COLOR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847051
+    m_Localized: repeat {COUNT} times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847052
+    m_Localized: repeat while {TEST}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847053
+    m_Localized: repeat until {TEST}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847054
+    m_Localized: if {TEST} then
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847055
+    m_Localized: wait {TIME} seconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847059
+    m_Localized: break loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847060
+    m_Localized: continue loop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847061
+    m_Localized: stop this flow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847062
+    m_Localized: stop all flows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847063
+    m_Localized: '{VALUE}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847064
+    m_Localized: '{VALUE}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847065
+    m_Localized: '{VALUE}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847066
+    m_Localized: '{A} {OP} {B}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847067
+    m_Localized: '{A} {OP} {B}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847068
+    m_Localized: '{A} {OP} {B}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847069
+    m_Localized: not {VALUE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847070
+    m_Localized: pick random {A} to {B}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847071
+    m_Localized: '{OP} of {VALUE}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847072
+    m_Localized: '{VALUE}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847073
+    m_Localized: join {A} {B}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847074
+    m_Localized: say {TEXT}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847075
+    m_Localized: say {TEXT} for {TIME} seconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847076
+    m_Localized: clear speech
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847077
+    m_Localized: '{VAR}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847078
+    m_Localized: '{NAME}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847079
+    m_Localized: set {VAR} to {VALUE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847080
+    m_Localized: change {VAR} by {VALUE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353191145140224
+    m_Localized: when cloned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 353191128363008
+    m_Localized: create clone of this object
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847083
+    m_Localized: add {VALUE} to {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847084
+    m_Localized: item {INDEX} of {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847085
+    m_Localized: length of {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847086
+    m_Localized: delete item {INDEX} of {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847087
+    m_Localized: replace item {INDEX} of {VAR} with {VALUE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847088
+    m_Localized: insert {VALUE} at {INDEX} of {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847089
+    m_Localized: index of {VALUE} in {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847090
+    m_Localized: copy of {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847091
+    m_Localized: sort {VAR} {ORDER}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847092
+    m_Localized: items {FROM} to {TO} of {VAR}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847093
+    m_Localized: is {VAR} empty?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847094
+    m_Localized: define {NAME}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847095
+    m_Localized: call {NAME} {ARG0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847096
+    m_Localized: result of {NAME} {ARG0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847097
+    m_Localized: return {VALUE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847098
+    m_Localized: length of {TEXT}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847099
+    m_Localized: does {TEXT} contain {PART}?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847100
+    m_Localized: '{OP} {TEXT}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847101
+    m_Localized: number from {VALUE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847102
+    m_Localized: text from {VALUE}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847103
+    m_Localized: seconds since run
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847106
+    m_Localized: Events
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847107
+    m_Localized: Motion
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847108
+    m_Localized: Control
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847109
+    m_Localized: Logic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847110
+    m_Localized: Math
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847111
+    m_Localized: Text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847112
+    m_Localized: Variables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847113
+    m_Localized: Lists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847114
+    m_Localized: Functions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847115
+    m_Localized: Custom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847116
+    m_Localized: Run
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847117
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847118
+    m_Localized: Step
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847119
+    m_Localized: Stop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847120
+    m_Localized: Undo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847121
+    m_Localized: Redo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847122
+    m_Localized: Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847123
+    m_Localized: Load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847124
+    m_Localized: Example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847125
+    m_Localized: Reset cube
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847126
+    m_Localized: New
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847127
+    m_Localized: Variables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847128
+    m_Localized: Arrange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847129
+    m_Localized: Block...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847130
+    m_Localized: Copy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847131
+    m_Localized: Paste
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847132
+    m_Localized: Delete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847133
+    m_Localized: + Input
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847134
+    m_Localized: '- Input'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847135
+    m_Localized: Block library
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847136
+    m_Localized: "Search blocks\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847137
+    m_Localized: Workspace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847138
+    m_Localized: "Drag blocks to connect \xB7 Drag empty space to pan \xB7 Scroll to zoom"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847139
+    m_Localized: Cube preview
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847140
+    m_Localized: Your cube is ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847141
+    m_Localized: READY TO RUN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847142
+    m_Localized: PAUSED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847143
+    m_Localized: RUNNING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847144
+    m_Localized: flows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847145
+    m_Localized: FINISHED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847146
+    m_Localized: ERROR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847147
+    m_Localized: SELECT A BLOCK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847148
+    m_Localized: EDIT HISTORY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847149
+    m_Localized: Function arguments
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847150
+    m_Localized: Comma separated. Reordering preserves connected values.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847151
+    m_Localized: Apply
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847152
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1509847153
+    m_Localized: Workspace variables
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624256
+    m_Localized: Create
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624257
+    m_Localized: Remove
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624258
+    m_Localized: Close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624259
+    m_Localized: Enable block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624260
+    m_Localized: Disable block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624261
+    m_Localized: Expand block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624262
+    m_Localized: Collapse block
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624263
+    m_Localized: Comment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624264
+    m_Localized: Save comment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624265
+    m_Localized: Arguments...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624266
+    m_Localized: Select a block first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624267
+    m_Localized: Block placed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624268
+    m_Localized: "Connected \xB7 Undo restores the entire change"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624269
+    m_Localized: Stack copied
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624270
+    m_Localized: Stack pasted with fresh IDs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624271
+    m_Localized: Saved program + undo history
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624272
+    m_Localized: Loaded program + undo history
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624273
+    m_Localized: "Stopped \xB7 all pending actions cancelled"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624274
+    m_Localized: "Running a snapshot \xB7 edits apply on the next run"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624275
+    m_Localized: "Ready \xB7 drag a block from the library to begin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624276
+    m_Localized: else
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624277
+    m_Localized: else if {CONDITION} then
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624278
+    m_Localized: branch {INDEX}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624279
+    m_Localized: true
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624280
+    m_Localized: false
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624281
+    m_Localized: and
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624282
+    m_Localized: or
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624283
+    m_Localized: space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624284
+    m_Localized: cyan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624285
+    m_Localized: coral
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624286
+    m_Localized: violet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624287
+    m_Localized: gold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624288
+    m_Localized: white
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624293
+    m_Localized: round
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624294
+    m_Localized: floor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624295
+    m_Localized: ceil
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624296
+    m_Localized: abs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624297
+    m_Localized: sqrt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624298
+    m_Localized: sin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624299
+    m_Localized: cos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624300
+    m_Localized: log
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624301
+    m_Localized: pi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624302
+    m_Localized: e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624303
+    m_Localized: infinity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624304
+    m_Localized: upper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624305
+    m_Localized: lower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624306
+    m_Localized: trim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624307
+    m_Localized: ascending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1526624308
+    m_Localized: descending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 158016812773376
+    m_Localized: More
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185746644168704
+    m_Localized: Drag to move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 185746723860480
+    m_Localized: Resize panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193246495928320
+    m_Localized: Minimize
+    m_Metadata:
+      m_Items: []
+  - m_Id: 193246512705536
+    m_Localized: Restore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 198406676836352
+    m_Localized: All blocks
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

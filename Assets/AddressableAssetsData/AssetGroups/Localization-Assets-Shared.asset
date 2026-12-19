@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-Assets-Shared
+  m_GUID: 35fc2559e7cdec34e81a8d3b94db8067
+  m_SerializeEntries:
+  - m_GUID: 2c8e79b1de4c2bc43af4d9c7749caedb
+    m_Address: Assets/CodeCraft/Localization/NativeBlocks Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: aee0f11bf48c94b44b12e58c454e5457, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: f37e606539eaed84eb842db44341289d, type: 2}
+    - {fileID: 11400000, guid: 6935826d982c9e44baf322a38d923523, type: 2}
+    - {fileID: 11400000, guid: 9151dfe6cd96dd74cb0cda61934946c1, type: 2}
